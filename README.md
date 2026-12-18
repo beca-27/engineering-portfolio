@@ -1,100 +1,33 @@
-# Engineering Portfolio
+# Adriana Acosta Beitra
 
-Independent technology projects focused on hardware diagnostics, IT troubleshooting, and AI-enabled development.
+**Engineering Portfolio**
 
-## BEIRO TechOps
+Computer engineering, hardware diagnostics and practical technology projects.
 
-**Independent Hardware Diagnostics Project**
+Advanced Repair Agent at Geek Squad · Billing Manager at Family Medical Centre
 
-### Project Overview
+I explore technical solutions to real problems through hands-on experience, independent projects and AI-enabled development.
 
-BEIRO TechOps is an independent technology project inspired by my hands-on experience in computer repair and hardware troubleshooting.
+## Selected projects
 
-The project aims to simplify technical diagnostics through a centralized, offline environment for Windows and Linux, prioritizing customer data protection and controlled diagnostic procedures.
+| [BEIRO TechOps](projects/techops.md) | [BEIRO RevOps](projects/revops.md) | [BEIRO MedOps & Core](projects/medops-core.md) |
+| :--- | :--- | :--- |
+| Hardware diagnostics | Revenue cycle automation | Healthcare operations & cloud infrastructure |
+| Windows and Linux diagnostic environment. | Administrative workflows and remittance analytics. | Productivity reporting and backend development. |
+| Laboratory prototype | Functional prototype | Browser extension; backend in development |
+| [View project →](projects/techops.md) | [View project →](projects/revops.md) | [View project →](projects/medops-core.md) |
 
-### My Contributions
+Each project page includes my contributions, the technical areas I am exploring and its current development status. Source code remains private.
 
-- Identifying practical challenges in computer diagnostics and repair.
-- Defining functional requirements and diagnostic workflows.
-- Guiding project development using AI-powered tools.
-- Reviewing functionality and identifying potential improvements.
-- Establishing data protection and non-destructive diagnostic requirements.
+## Education
 
-### Technical Areas I'm Exploring
+**Miami Dade College**  
+Associate in Arts · December 2026 · GPA 3.92
 
-- Hardware Architecture
-- BIOS / UEFI
-- Windows & Linux
-- System Integration
-- Python
+## Professional experience
 
-### Current Status
+**Geek Squad** — Advanced Repair Agent  
+Hardware diagnostics and computer troubleshooting.
 
-Functional laboratory prototype with automated testing and virtual environment validation. Physical hardware testing remains pending.
-
----
-
-## BEIRO RevOps
-
-**Revenue Cycle Automation & Analytics Project**
-
-### Project Overview
-
-BEIRO RevOps is an independent technology project inspired by my professional experience in healthcare revenue cycle management.
-
-The project focuses on automating repetitive administrative workflows, organizing electronic remittance data, and improving operational visibility through analytics.
-
-### My Contributions
-
-- Identifying inefficiencies in revenue cycle operations.
-- Defining automation requirements and business logic.
-- Guiding project development using AI-powered tools.
-- Reviewing workflows, data accuracy, and operational functionality.
-- Identifying errors and opportunities for process improvement.
-
-### Technical Areas I'm Exploring
-
-- Python Automation
-- Data Processing
-- Desktop Application Integration
-- Database Management
-- Data Analytics
-
-### Current Status
-
-Functional prototype undergoing iterative testing, validation, and reliability improvements.
-
----
-
-## BEIRO MedOps & Core Backend
-
-**Healthcare Operations Analytics & Product Infrastructure**
-
-### Project Overview
-
-BEIRO MedOps is an independent technology project focused on healthcare operational analytics, productivity tracking, and workflow optimization.
-
-The project combines a browser extension with an evolving cloud backend designed to support technical monitoring, account management, authentication, licensing, and future subscription services, while prioritizing data privacy.
-
-### My Contributions
-
-- Identifying operational challenges through healthcare management experience.
-- Defining product requirements, reporting logic, and business rules.
-- Guiding frontend and backend development using AI-powered tools.
-- Defining account, licensing, and subscription requirements.
-- Reviewing functionality, operational reliability, and data privacy requirements.
-
-### Technical Areas I'm Exploring
-
-- Chrome Extension Architecture
-- JavaScript
-- Supabase & PostgreSQL
-- Backend Infrastructure
-- API Integration
-- Authentication & Authorization
-- Data Analytics
-- Privacy-by-Design
-
-### Current Status
-
-Functional browser extension with versioned releases and automated testing. Backend infrastructure is under phased development, with commercial account and licensing features pending production deployment.
+**Family Medical Centre** — Billing Manager  
+Healthcare revenue cycle management and operational process improvement.
