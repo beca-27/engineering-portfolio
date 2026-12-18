@@ -22,7 +22,7 @@ Each project page includes my contributions, the technical areas I am exploring 
 ## Education
 
 **Miami Dade College**  
-Associate in Arts · December 2026 · GPA 3.92
+Associate in Arts (Computer Engineering Pathway) · December 2026 · GPA 3.92
 
 ## Professional experience
 
